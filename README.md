@@ -13,6 +13,9 @@ different environments: Cursor, Claude Code, claude.ai, and the Claude API.
 |-------|-------------|
 | [create-skill](create-skill/SKILL.md) | Creates new skills and instruction files for Claude in any environment. The "meta" skill that generates all others. |
 | [security-guardian](security-guardian/SKILL.md) | Comprehensive security layer: audits code, dependencies, configs, detects prompt injection, protects sensitive data, and prevents unsafe advice. |
+| [react-conventions](react-conventions/SKILL.md) | Coding conventions for React + Vite + TypeScript projects: project structure, i18n with react-i18next, component architecture, form patterns (React Hook Form + Zod), and SCSS modules. |
+| [create-react-component](create-react-component/SKILL.md) | Creates a new reusable React component with its folder, index.tsx, styles.module.scss, TypeScript props interface, and i18n support. |
+| [create-react-screen](create-react-screen/SKILL.md) | Creates a new React screen/page with its folder, index.tsx, styles.module.scss, optional form.ts (React Hook Form + Zod), and registers the route in App.tsx. |
 
 ---
 
